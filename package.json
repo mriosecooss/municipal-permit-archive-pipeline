@@ -1,0 +1,10 @@
+{
+  "name": "municipal-permit-archive-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pipeline para descargar, clasificar y organizar documentos de permisos de construccion municipales por rol/ID de propiedad.",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.45.0"
+  }
+}

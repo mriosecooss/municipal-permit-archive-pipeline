@@ -1,0 +1,7 @@
+node_modules/
+data/
+tessdata_custom/
+.env
+*.log
+sesion.json
+checkpoint.json
